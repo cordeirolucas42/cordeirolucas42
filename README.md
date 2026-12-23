@@ -7,13 +7,6 @@ I'm Lucas Cordeiro (he/him), Software Engineer
 - *Front End:* HTML; CSS; Bootstrap e Material Design; Typescript; JavaScript avançado; React.
 - *Soft Skills:* Metodologias ágeis, Introdução ao mundo do desenvolvimento; Lógica de programação; Introdução ao JavaScript; IDE e Console; Banco de dados; GIT; Programação Orientada a Objetos ;Boas práticas de desenvolvimento.
 
-#### 💻 **Main projects:**
-- [Motofast](https://motofast.vercel.app/) - Final project for [Gama Academy XP Program](https://www.gama.academy/gama-experience/desenvolvimento-full-stack) - Node, Express, PostgreSQL, Next, React, Bootstrap
-- [Device Mananger]([https://device-manager.d2v1ztj78y6nty.amplifyapp.com](https://github.com/cordeirolucas42/device-manager)) - Device Manager Prototype - Angular, Node.js, MySQL, REST, AWS Aplify, EC2, RDS
-- [Fala Voz](https://github.com/cordeirolucas42/fala-voz) - Course Divulgation Page - React.js, Gatsby, Gatsby Cloud
-- [YelpCamp](https://github.com/cordeirolucas42/YelpCamp) - Campgrounds Evaluation Page - HTML, CSS, Bootstrap, Express.js, MongoDB, Heroku
-- [avalobot](https://github.com/cordeirolucas42/avalovara-bot) - Twitter Bot - Node.js, PostgreSQL, Hero
-
 #### 📫 **You can find me at:**
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/cordeirolucas42/)](https://www.linkedin.com/in/cordeirolucas42/)
